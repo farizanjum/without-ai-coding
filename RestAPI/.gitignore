@@ -1,0 +1,5 @@
+#this ignores python cache files
+__pycache__/
+
+#this ignores all the files that ends with .vscode extensions.
+.vscode/ 

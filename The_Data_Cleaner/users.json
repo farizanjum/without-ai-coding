@@ -1,0 +1,9 @@
+{
+  "users": [
+    {"id": 1, "name": "Fariz", "valid": true},
+    {"id": 2, "name": "", "valid": false},
+    {"id": 3, "name": "Mistral_User", "valid": true},
+    {"id": 4, "name": "12345", "valid": false},
+    {"id": 5, "name": "Batman", "valid": true}
+  ]
+}

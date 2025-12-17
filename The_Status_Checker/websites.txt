@@ -1,0 +1,4 @@
+https://jsonplaceholder.typicode.com/posts/1
+https://this-site-does-not-exist-123.com
+https://google.com
+https://www.vidhisaarai.in/docs
