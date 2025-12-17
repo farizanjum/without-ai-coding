@@ -14,3 +14,4 @@ I don't think anyone will ever clone this repo.
 
 Bye, i can't write too much without AI.
 
+# NOTE: Even the README.md file is written without AI 

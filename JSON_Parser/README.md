@@ -53,3 +53,4 @@ Create parser.py. Write the code to do the following:
 * Open a new file result.txt in write mode ("w").
 * Write the final number into that file.
 
+# NOTE: Even the README.md file is written without AI 

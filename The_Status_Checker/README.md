@@ -27,3 +27,5 @@ https://www.vidhisaarai.in/docs
 * Except: (If the site doesn't exist, Python will crash with a connection error). Catch that error and print "❌ [URL] Failed to Connect".
 
 **This is the hardest one yet. You have to handle Connection Errors. If you don't use try/except, the script will crash on the second URL and never check Google.**
+
+# NOTE: Even the README.md file is written without AI 

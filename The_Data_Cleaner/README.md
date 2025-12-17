@@ -33,3 +33,5 @@ Write cleaner.py (NO AI):
 * The Output: Print the clean list: ['Fariz', 'Mistral_User', 'Batman'].
 
 **Why this matters: If you don't filter user input like this, a user will enter their name as DROP TABLE users (SQL Injection) or send a 1GB string to crash your Mistral API. Validation is defense.**
+
+# NOTE: Even the README.md file is written without AI 
